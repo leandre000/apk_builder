@@ -3,3 +3,5 @@ bundletool*
 *.keystore
 *.apks
 my-release-key.keystore
+config.bat
+node_modules
